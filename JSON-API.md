@@ -12,10 +12,18 @@
       "y": -50 }
 
     Command Line Example:
-    $ curl -H "Content-type: application/json" -X POST -d '{"x":0,"y":0}' http://localhost:8080/go
+    curl \
+      -H "Content-type: application/json" \
+      -X POST \
+      -d '{"x":0,"y":0}' \
+      http://localhost:8080/go
     "OK"
 
-    $ curl -H "Content-type: application/json" -X POST -d '{"x":50,"y":-50}' http://localhost:8080/go
+    $ curl \
+      -H "Content-type: application/json" \
+      -X POST \
+      -d '{"x":50,"y":-50}' \
+      http://localhost:8080/go
     "OK"
 
 
