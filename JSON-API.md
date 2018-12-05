@@ -36,7 +36,7 @@
 
 
 ## Moving stylus down:
-    HTTP POST <robotURL>/up
+    HTTP POST <robotURL>/down
 
     Command Line Example:
     $ curl -X POST http://localhost:8080/down
